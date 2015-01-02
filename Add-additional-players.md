@@ -3,11 +3,11 @@ You can add up to eight players to ZonePlayer.
 In order to add a new player you need to change: ZonePlayer / ZonePlayerWpf / MainWindow.xaml 
 
 Step 1: Add additional row(s)
-13         <Grid.RowDefinitions> 
-14             <RowDefinition Height="100*"/> 
-15             <RowDefinition Height="100*"/> 
-16             <RowDefinition Height="100*"/> 
-17         </Grid.RowDefinitions> 
+         <Grid.RowDefinitions> 
+            <RowDefinition Height="100*"/> 
+            <RowDefinition Height="100*"/> 
+            <RowDefinition Height="100*"/> 
+        </Grid.RowDefinitions> 
 
 Step 2: Add additional player grids
 21         <Grid Background="Red" Margin="0,1,0,1"> 
